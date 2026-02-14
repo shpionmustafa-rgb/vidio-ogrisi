@@ -1,0 +1,9 @@
+python-telegram-bot==20.8
+requests
+pytz
+Pillow
+SpeechRecognition
+pydub
+flask
+gunicorn
+yt-dlp
